@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Trang chủ</title>
+  </head>
+  <body>
+    <header class="header-site">
+      <div class="header-container">
+        <a class="logo-brand" href="#">
+          <img
+            src="img/logo_ph.png"
+            alt="Furniture Store Logo"
+            class="img-fluid"
+          />
+        </a>
+        <form class="search-bar">
+          <input type="search" aria-label="Search" />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="menu-toggle" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="#" class="dropdown-toggle"
+              ><i class="fa-regular fa-circle-user"></i
+            ></a>
+            <div class="dropdown-content">
+              <a href="#">Seller</a>
+              <a href="#">Customer</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#" class="dropdown-toggle"
+              ><i class="fa-regular fa-circle-question"></i
+            ></a>
+            <div class="dropdown-content"></div>
+          </li>
+          <li>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <div class="container">
+      <div class="container-content-left">
+        <h4>ALL PRODUCTS <i class="fa-solid fa-chevron-down"></i></h4>
+        <div class="container-content-category">
+          <div class="container-content-category--item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <g
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 11a2 2 0 0 1 2 2v1h12v-1a2 2 0 1 1 4 0v5a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2z"
+                />
+                <path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3m-8-6v9" />
+              </g>
+            </svg>
+            <p>Sofa</p>
+          </div>
+          <div class="container-content-category--item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 256 256"
+            >
+              <path
+                fill="currentColor"
+                d="M216 88.8V72a40 40 0 0 0-40-40H80a40 40 0 0 0-40 40v16.8a40 40 0 0 0 0 78.4V200a16 16 0 0 0 16 16h144a16 16 0 0 0 16-16v-32.8a40 40 0 0 0 0-78.4ZM80 48h96a24 24 0 0 1 24 24v16.8a40.07 40.07 0 0 0-32 39.2H88a40.07 40.07 0 0 0-32-39.2V72a24 24 0 0 1 24-24Zm128.39 104H208a8 8 0 0 0-8 8v40H56v-40a8 8 0 0 0-8-8h-.39A24 24 0 1 1 72 128v40a8 8 0 0 0 16 0v-24h80v24a8 8 0 0 0 16 0v-40a24 24 0 1 1 24.39 24Z"
+              />
+            </svg>
+            <p>Armchair</p>
+          </div>
+          <div class="container-content-category--item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M20 10s2.375 1.822 1.375 4.667s0 4.74.625 5.333m-2-10H4m16 0V4M4 10s-2.375 1.822-1.375 4.667s0 4.74-.625 5.333m2-10V4m18 0h-2M2 4h2m0 0h16m-9 3h2"
+              />
+            </svg>
+            <p>Table</p>
+          </div>
+          <div class="container-content-category--item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <g
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                color="currentColor"
+              >
+                <path
+                  d="M5.5 18v3m13-3v3M21 3H3v10c0 2.357 0 3.535.824 4.268S5.974 18 8.625 18h6.75c2.652 0 3.977 0 4.801-.732C21 16.535 21 15.357 21 13zM2 3h20M3 10.5h18"
+                />
+                <path
+                  d="m10 13.5l.155.078c.42.21.631.315.858.369s.461.053.931.053h.112c.47 0 .705 0 .931-.053c.227-.054.437-.16.858-.37L14 13.5m-4-7l.155.078c.42.21.631.315.858.369s.461.053.931.053h.112c.47 0 .705 0 .931-.053c.227-.054.437-.16.858-.37L14 6.5"
+                />
+              </g>
+            </svg>
+            <p>Cabinet</p>
+          </div>
+          <div class="container-content-category--item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 256 256"
+            >
+              <path
+                fill="currentColor"
+                d="M208 136h-32v-32h16a16 16 0 0 0 16-16V40a16 16 0 0 0-16-16H64a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h16v32H48a16 16 0 0 0-16 16v16a16 16 0 0 0 16 16h8v40a8 8 0 0 0 16 0v-40h112v40a8 8 0 0 0 16 0v-40h8a16 16 0 0 0 16-16v-16a16 16 0 0 0-16-16ZM64 40h128v48H64Zm32 64h64v32H96Zm112 64H48v-16h160v16Z"
+              />
+            </svg>
+            <p>Chair</p>
+          </div>
+          <div class="container-content-category--item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 256 256"
+            >
+              <path
+                fill="currentColor"
+                d="M208 72H24V48a8 8 0 0 0-16 0v160a8 8 0 0 0 16 0v-32h208v32a8 8 0 0 0 16 0v-96a40 40 0 0 0-40-40ZM24 88h72v72H24Zm88 72V88h96a24 24 0 0 1 24 24v48Z"
+              />
+            </svg>
+            <p>Bed</p>
+          </div>
+        </div>
+        <h4>Best Seller</h4>
+        <h4>Flash Sell</h4>
+      </div>
+
+      <div class="container-content-right">
+        <a href="#" class="prestige-banner-link">
+          <div class="container-banner">
+            <img src="img/banner.png" alt="Banner Prestige Home" />
+            <div class="prestige-banner-text">
+              <span
+                >WELCOME TO
+                <p>PRESTIGE HOME</p></span
+              >
+              <span>THE PLACE YOU CAN FIND UNIQUE AND TRENDY PRODUCTS</span>
+            </div>
+            <div class="prestige-banner-benefit">
+              <span>
+                <i class="fa-solid fa-headset"></i>
+                24/7 Support Always Be There for You
+              </span>
+              <span>
+                <i class="fa-solid fa-tag"></i>
+                Low Prices Than in Other Stores
+              </span>
+              <span>
+                <i class="fa-solid fa-truck"></i>
+                Free Delivery From £30
+              </span>
+              <span>
+                <i class="fa-solid fa-wheat-awn"></i>
+                Fresh Products Every Day
+              </span>
+            </div>
+          </div>
+        </a>
+        <div class="trending-section">
+          <h4>Trending</h4>
+          <p>most wanted on social media</p>
+          <button class="nav-btn prev-btn">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="nav-btn next-btn">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+          <div class="product-scroll">
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Bombi_Chair.jpg" alt="Bombi Chair" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Bombi Chair</p>
+                <p class="item-price">€399.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Marvelous.png" alt="Marvelous Modern 3 Seater" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Marvelous Modern 3 Seater</p>
+                <p class="item-price">€599.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Puff_Armchair.jpg" alt="Puff Armchair" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Puff Armchair</p>
+                <p class="item-price">€200.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Poltroncina_Genny.jpg" alt="Poltroncina Genny" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Poltroncina Genny</p>
+                <p class="item-price">€399.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <span class="best-price-tag">Best Price</span>
+                <img src="img/Plug_Chair.jpg" alt="Plug 2001 Chair" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Plug 2001 Chair</p>
+                <p class="item-price">€399.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Paddock_Armchair.jpg" alt="Paddock Armchair" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Paddock Armchair</p>
+                <p class="item-price">€599.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Torres_Clave.jpg" alt="Torres Clave" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Torres Clave</p>
+                <p class="item-price">€200.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+            <div class="item-card">
+              <a href="#">
+                <img src="img/Pan_Armchair.jpg" alt="Pan Armchair" />
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <p>Pan Armchair</p>
+                <p class="item-price">€399.00</p>
+                <a href="#" class="wishlist-btn"
+                  >Wishlist<i class="fa-regular fa-heart"></i
+                ></a>
+                <a href="#" class="expand-btn"
+                  ><i class="fa-solid fa-expand"></i
+                ></a>
+                <a href="#" class="cart-btn"
+                  ><i class="fa-solid fa-cart-shopping"></i
+                ></a>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="promo-layout">
+          <div class="promo-card discount-card">
+            <h2>
+              Save Up to 25% <br />
+              With Promo Code
+            </h2>
+            <p>Promo code: <span class="discount-code">WOODVEG25</span></p>
+            <p class="fine-print">
+              *Not combined with promotional offers and discounts
+            </p>
+          </div>
+          <div class="promo-card delivery-card">
+            <h2>
+              Free Delivery <br />
+              To Your Door
+            </h2>
+            <p>
+              Collect a basket worth more than £30 <br />
+              and get free delivery to your door.
+            </p>
+          </div>
+        </div>
+        <div class="sale-banner">
+          <h4>FLASH SALE</h4>
+          <p>UP TO 50% OFF</p>
+          <div class="item-display">
+            <div class="item-box">
+              <img src="img/Bombi_Chair.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Bombi_Chair.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Bombi_Chair.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Bombi_Chair.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Bombi_Chair.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Torres_Clave.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Torres_Clave.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+            <div class="item-box">
+              <img src="img/Pan_Armchair.jpg" alt="Super Chair" />
+              <h3>Super Chair</h3>
+              <div class="sale-price">160.55€</div>
+              <div class="original-price">300€</div>
+              <div class="deal-progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="countdown">end in 06:54</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-content">
+          <h4>PRE-ORDER</h4>
+          <p>start delivery from Sep 10 to sep 15</p>
+          <div class="carousel-content-product">
+            <div class="custom-carousel">
+              <div class="custom-carousel__container" id="carousel">
+                <div class="custom-carousel__item">
+                  <img src="img/Plug_Chair.jpg" alt="" />
+                </div>
+                <div class="custom-carousel__item">
+                  <img src="img/Plug_Chair.jpg" alt="" />
+                </div>
+                <div class="custom-carousel__item">
+                  <img src="img/Plug_Chair.jpg" alt="" />
+                </div>
+                <div class="custom-carousel__item">
+                  <img src="img/Plug_Chair.jpg" alt="" />
+                </div>
+                <div class="custom-carousel__item">
+                  <img src="img/Plug_Chair.jpg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="carousel-product">
+              <h4 class="chair-title">ARM CHAIR</h4>
+              <p class="award-badge">Award winning designs 2025</p>
+              <p class="price-tag">179 €</p>
+              <p class="description-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna ali
+              </p>
+              <p class="description-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna ali
+              </p>
+              <div class="color-choices">
+                <span
+                  class="color-option"
+                  style="background-color: #8b4513"
+                ></span>
+                <span
+                  class="color-option"
+                  style="background-color: #191970"
+                ></span>
+                <span
+                  class="color-option"
+                  style="background-color: #6b8e23"
+                ></span>
+                <span
+                  class="color-option"
+                  style="background-color: #ffd700"
+                ></span>
+                <span
+                  class="color-option"
+                  style="background-color: #a9a9a9"
+                ></span>
+              </div>
+              <div class="order-stats">
+                <button class="preorder-button">Pre-order</button>
+                <div class="order-stats-text">
+                  <p>340 Customers have placed orders</p>
+                  <p>Pre-order before Aug 31</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="recent-viewed">
+          <h4 class="recent-viewed-title">RECENT VIEWED</h4>
+          <div class="product-grid">
+            <div class="product-card">
+              <img
+                src="img/sofa-vang-da-3-cho-tua-dieu-chin.jpg"
+                alt="Green Corner Sofa"
+                class="product-image"
+              />
+              <h3 class="product-name">GREEN CORNER</h3>
+              <p class="product-price"><s>$1,099</s> <span>$999</span></p>
+              <span class="sale-badge">Sale 10%</span>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="img/sofa-vang-da-3-cho-tua-dieu-chin.jpg"
+                alt="Nude Sofa"
+                class="product-image"
+              />
+              <h3 class="product-name">NUDE</h3>
+              <p class="product-price">$299</p>
+              <span class="new-badge">New</span>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="img/sofa-vang-da-3-cho-tua-dieu-chin.jpg"
+                alt="Nude Sofa"
+                class="product-image"
+              />
+              <h3 class="product-name">NUDE</h3>
+              <p class="product-price">$299</p>
+              <span class="new-badge">New</span>
+            </div>
+          </div>
+        </div>
+        <div class="new-collections">
+          <h4 class="new-collections-title">NEW COLLECTIONS</h4>
+          <p class="subtitle">Award winning design 2026</p>
+          <div class="collection-grid">
+            <div class="collection-card">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=600&fit=crop"
+                alt="Interior"
+                class="collection-image"
+              />
+              <div class="collection-info">
+                <h3 class="collection-name">INTERIOR</h3>
+              </div>
+            </div>
+            <div class="collection-card">
+              <img
+                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop"
+                alt="Decoration"
+                class="collection-image"
+              />
+              <div class="collection-info">
+                <h3 class="collection-name">DECORATION</h3>
+              </div>
+            </div>
+            <div class="collection-card">
+              <img
+                src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=400&h=300&fit=crop"
+                alt="Chair"
+                class="collection-image"
+              />
+              <div class="collection-info">
+                <h3 class="collection-name">CHAIR</h3>
+              </div>
+            </div>
+            <div class="collection-card">
+              <img
+                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop"
+                alt="Sofa"
+                class="collection-image"
+              />
+              <div class="collection-info">
+                <h3 class="collection-name">SOFA</h3>
+              </div>
+            </div>
+            <div class="collection-card">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop"
+                alt="Furniture"
+                class="collection-image"
+              />
+              <div class="collection-info">
+                <h3 class="collection-name">FURNITURE</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="request-wrapper">
+          <div class="title-section">
+            <h1 class="page-title">CUSTOM REQUEST</h1>
+            <p class="page-subtitle">Get a free 3D mock-up in 24 hours</p>
+          </div>
+          <div class="content-grid">
+            <div class="left-panel">
+              <div
+                class="drop-zone"
+                onclick="document.getElementById('fileInput').click()"
+              >
+                <i class="fas fa-cloud-upload-alt upload-ico"></i>
+                <h3 class="drop-title">Upload your ideas</h3>
+                <p class="drop-subtitle">or Drop images</p>
+              </div>
+
+              <input
+                type="file"
+                id="fileInput"
+                class="hidden-input"
+                multiple
+                accept="image/*"
+              />
+
+              <div class="preview-grid" id="imageGrid">
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+              </div>
+            </div>
+            <div class="right-panel">
+              <label class="input-label">Detail your requirements</label>
+              <textarea
+                class="text-area"
+                placeholder="Table&#10;Material: Oak&#10;Color: Dark&#10;Dimension: 750x80x120cm"
+              ></textarea>
+              <div class="footer-section">
+                <div class="qty-group">
+                  <span class="qty-label">Quantity</span>
+                  <input type="number" class="qty-input" value="10" min="1" />
+                  <span class="qty-unit">pcs.</span>
+                </div>
+
+                <div class="btn-group">
+                  <button class="action-btn cancel-btn">Cancel</button>
+                  <button class="action-btn submit-btn">Check out</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-column">
+          <div class="footer-logo">
+            <img src="img/logo_ph.png" alt="" />
+          </div>
+          <p class="footer-description">
+            Crafting timeless, elegant furniture to elevate your living spaces
+            with sophistication and comfort.
+          </p>
+          <div class="footer-contact">
+            <p>
+              <i class="fas fa-map-marker-alt"></i> 123 Furniture Street, Ho Chi
+              Minh City, Vietnam
+            </p>
+            <p><i class="fas fa-envelope"></i> contact@PRESTIGE HOME.vn</p>
+            <p><i class="fas fa-phone"></i> (+84) 123 456 789</p>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Collections</h3>
+          <ul>
+            <li><a href="#">Sofas</a></li>
+            <li><a href="#">Tables & Chairs</a></li>
+            <li><a href="#">Cabinets</a></li>
+            <li><a href="#">Decor</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>SHARE & GET FREE SHIPPING</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email" />
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Furniture. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="js/index.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/filter.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/js/bootstrap.min.js"
+      integrity="sha512-zKeerWHHuP3ar7kX2WKBSENzb+GJytFSBL6HrR2nPSR1kOX1qjm+oHooQtbDpDBSITgyl7QXZApvDfDWvKjkUw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+  </body>
+</html>
